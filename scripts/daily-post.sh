@@ -4,6 +4,6 @@
 export PATH="$HOME/.local/bin:$HOME/.bun/bin:$HOME/.local/share/nvm/v23.7.0/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 cd "$(dirname "$0")/.." || exit 1
 echo "=== $(date '+%F %T') daily post run in $(pwd)"
-exec claude -p "$(cat scripts/daily-post.md)" \
+exec caffeinate -i claude -p "$(cat scripts/daily-post.md)" \
   --permission-mode acceptEdits \
-  --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(date:*),Bash(ls:*),Bash(node scripts/:*),Bash(bunx astro build:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(git status:*)" < /dev/null
+  --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(date:*),Bash(ls:*),Bash(node scripts/*),Bash(bunx astro build:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(git status:*)" < /dev/null
