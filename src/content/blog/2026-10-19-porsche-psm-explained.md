@@ -1,5 +1,5 @@
 ---
-title: "PSM Explained: What Porsche Stability Management Actually Does"
+title: "Porsche PSM Explained: What Stability Management Actually Does"
 description: "Porsche Stability Management arrived on the 996 Carrera 4 in 1998. How it reads the car, when it steps in, and what PSM Sport and PSM Off really change."
 date: 2026-10-19
 image: model-911-996

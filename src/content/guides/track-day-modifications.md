@@ -1,5 +1,5 @@
 ---
-title: "Porsche Track Day Modifications: What to Do First"
+title: "Porsche Track Day Preparation: Brakes, Tyres, Oil and What to Do First"
 description: "Sensible track day preparation for your Porsche: brakes, tyres, geometry, oil control, cooling, seats, data from Porsche Track Precision and AiM, and engine swaps."
 summary: "The weak points worth fixing, the upgrades owners fit, the data systems that help you improve, and the engine conversions people really do."
 order: 2

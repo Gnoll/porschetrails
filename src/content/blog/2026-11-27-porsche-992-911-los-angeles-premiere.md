@@ -2,8 +2,8 @@
 title: "Los Angeles, November 2018: The 992 Generation 911 Is Unveiled"
 description: "Eight years ago this week Porsche showed the eighth-generation 911 on the eve of the LA Auto Show. What the 992 changed, and what it kept."
 date: 2026-11-27
-image: model-911-992
-imageAlt: "A white Porsche 911 Carrera S of the 992 generation, seen from the front three-quarter"
+image: post-911-motor-show
+imageAlt: "A silver Porsche 911 on a motor show stand under stage lights"
 category: History
 ---
 

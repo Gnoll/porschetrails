@@ -2,8 +2,8 @@
 title: "Auto Zürich 2026: The GT3 Bergsport and a Hall of Classic Porsches"
 description: "Auto Zürich runs from 5 to 8 November. Porsche Schweiz is showing the Alpine-only 911 GT3 Bergsport, the Cayenne Electric and a hall of classic cars."
 date: 2026-11-05
-image: model-911-992-gt3
-imageAlt: "A white Porsche 911 GT3 of the 992 generation on a car transporter, seen from the rear three-quarter"
+image: post-zurich-motor-show
+imageAlt: "Classic and modern Porsches on display in an exhibition hall"
 category: News
 ---
 

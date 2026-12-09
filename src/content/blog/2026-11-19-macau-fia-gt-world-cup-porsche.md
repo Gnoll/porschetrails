@@ -2,8 +2,8 @@
 title: "Macau This Weekend: Four Porsche 911 GT3 Rs Chase a First FIA GT World Cup"
 description: "Porsche brings four 911 GT3 R cars to the FIA GT World Cup at the Macau Grand Prix, 19 to 22 November, still looking for its first win in the event."
 date: 2026-11-19
-image: event-wec-manthey-92
-imageAlt: "A Porsche 911 GT3 R of the current 992 generation in black and yellow Manthey colours at the 2026 6 Hours of Spa-Francorchamps"
+image: post-macau-street-circuit
+imageAlt: "A Porsche 911 GT3 R on a street circuit lined with barriers"
 category: Events
 ---
 

@@ -6,6 +6,7 @@ import Photo from "../../components/Photo.astro";
 import Credit from "../../components/Credit.astro";
 import { brand } from "../../brand";
 import { ogImage } from "../../lib/images";
+import { categorySlug } from "../../lib/blog";
 
 export async function getStaticPaths() {
   const posts = (await getCollection("blog")).sort((a, b) => +b.data.date - +a.data.date);
@@ -34,7 +35,7 @@ const schema = [{
   <article>
     <div class="narrow page-head">
       <Crumbs items={crumbs} />
-      <p class="eyebrow">{post.data.category} · <time datetime={post.data.date.toISOString()}>{fmt(post.data.date)}</time></p>
+      <p class="eyebrow"><a href={`/blog/category/${categorySlug(post.data.category)}/`}>{post.data.category}</a> · <time datetime={post.data.date.toISOString()}>{fmt(post.data.date)}</time></p>
       <h1>{post.data.title}</h1>
       <p class="lead">{post.data.description}</p>
     </div>

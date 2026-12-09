@@ -2,8 +2,8 @@
 title: "Frameless Windows in a Frost: Why Your Porsche's Door Glass Drops, and What Ice Does to It"
 description: "Modern 911s, Boxsters and Caymans lower their door glass slightly every time a door opens. In a hard frost that can catch you out. Here is how to avoid damage."
 date: 2026-12-08
-image: model-911-997
-imageAlt: "White 997-generation Porsche 911 Carrera coupé parked on grass, showing its frameless door glass"
+image: post-frameless-windows
+imageAlt: "Frost on the frameless door window of a Porsche 911"
 category: Tech
 ---
 

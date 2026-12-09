@@ -1,0 +1,19 @@
+---
+import Photo from "./Photo.astro";
+import { categorySlug, fmtDate, type Post } from "../lib/blog";
+interface Props { posts: Post[]; eagerCount?: number }
+const { posts, eagerCount = 2 } = Astro.props;
+---
+
+<ul class="grid wide">
+  {posts.map((p, i) => (
+    <li class="card">
+      <Photo slot={p.data.image} alt={p.data.imageAlt} eager={i < eagerCount} />
+      <div class="card-body">
+        <p class="eyebrow"><a href={`/blog/category/${categorySlug(p.data.category)}/`}>{p.data.category}</a> · <time datetime={p.data.date.toISOString()}>{fmtDate(p.data.date)}</time></p>
+        <h3><a href={`/blog/${p.id}/`}>{p.data.title}</a></h3>
+        <p>{p.data.description}</p>
+      </div>
+    </li>
+  ))}
+</ul>

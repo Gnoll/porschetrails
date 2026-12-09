@@ -2,8 +2,8 @@
 title: "Monza Finale: Manthey's 911 Wins by 0.27 Seconds, but the LMGT3 Title Goes to Corvette"
 description: "The #92 Manthey Porsche 911 GT3 R won LMGT3 at the 6 Hours of Monza on 8 November, but TF Sport's Jonny Edgar took the title in a Corvette."
 date: 2026-11-09
-image: event-wec-manthey-92
-imageAlt: "The black and yellow #92 The Bend Manthey Porsche 911 GT3 R LMGT3 at the 2026 6 Hours of Spa-Francorchamps"
+image: post-monza-gt-race
+imageAlt: "A Porsche 911 GT3 R race car through a chicane at an Italian circuit"
 category: Events
 ---
 

@@ -2,8 +2,8 @@
 title: "Maxson Takes the 2026 Carrera Cup North America Title at COTA"
 description: "Tyler Maxson clinched the Carrera Cup North America Pro title at COTA on Saturday and won Sunday's finale, his ninth win of the 2026 season."
 date: 2026-10-26
-image: event-carrera-cup
-imageAlt: "Two Porsche 911 Cup cars racing at Thruxton in the 2026 Porsche Carrera Cup Great Britain"
+image: post-carrera-cup-podium
+imageAlt: "Champagne spraying on a race podium at sunset"
 category: Events
 ---
 

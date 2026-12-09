@@ -35,6 +35,8 @@ export interface Trail {
 export interface Model {
   slug: string;
   name: string;
+  /** Page title override, written for what people search for. */
+  seoTitle?: string;
   years: string;
   type: string;
   engine: string;
@@ -62,6 +64,8 @@ export interface EventItem {
   image?: string;
   imageAlt?: string;
   relatedTrail?: string;
+  /** Confirmed dates of upcoming editions (YYYY-MM-DD, end inclusive), with the page that confirms them. Feeds /events.ics. */
+  editions?: { start: string; end: string; source: string }[];
   /** Where the event is based, for the map. Omit for series that move around. */
   lat?: number;
   lng?: number;

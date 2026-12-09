@@ -1,9 +1,9 @@
 ---
-title: "PDK Explained: How Porsche's Dual-Clutch Gearbox Works"
+title: "What Is Porsche PDK? The Dual-Clutch Gearbox Explained"
 description: "PDK started in Porsche's 1980s racing cars and reached the 911 in 2008. How the two clutches work, where it came from, and what it means for owners."
 date: 2026-10-17
-image: model-911-997
-imageAlt: "A white Porsche 911 Carrera S of the 997 generation"
+image: post-porsche-pdk
+imageAlt: "The gear selector and paddle shifters inside a modern Porsche 911"
 category: Tech
 ---
 

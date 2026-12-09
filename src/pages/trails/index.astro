@@ -3,7 +3,7 @@ import Base from "../../layouts/Base.astro";
 import Crumbs from "../../components/Crumbs.astro";
 import TrailCard from "../../components/TrailCard.astro";
 import { brand } from "../../brand";
-import { trails, regions } from "../../data/trails";
+import { trails, regions, countries } from "../../data/trails";
 
 const crumbs = [{ label: "Trails" }];
 const schema = [{
@@ -30,6 +30,10 @@ const schema = [{
       {regions.map((r) => (
         <li><a href={`#${r.slug}`}>{r.name}<small>{trails.filter((t) => t.region === r.name).length}</small></a></li>
       ))}
+    </ul>
+    <p class="meta" style="margin:.8rem 0 .4rem">By country</p>
+    <ul class="pills">
+      {countries.map((c) => <li><a href={`/trails/${c.slug}/`}>{c.name}<small>{c.trails.length}</small></a></li>)}
     </ul>
     {regions.map((r, ri) => (
       <section id={r.slug} style="scroll-margin-top:5rem">

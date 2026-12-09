@@ -2,8 +2,8 @@
 title: "Rear-Axle Steering Explained: Why the Back Wheels of a Modern 911 Turn"
 description: "How Porsche rear-axle steering works, why the rear wheels turn against the fronts at low speed and with them at high speed, and what it means in winter."
 date: 2026-12-01
-image: model-911-992-gt3
-imageAlt: "A white Porsche 911 GT3 of the 992 generation, seen from the rear three-quarter on a car transporter."
+image: post-rear-axle-steering
+imageAlt: "A modern Porsche 911 turning through an alpine hairpin"
 category: Tech
 ---
 

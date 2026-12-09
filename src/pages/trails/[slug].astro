@@ -5,7 +5,9 @@ import Photo from "../../components/Photo.astro";
 import Credit from "../../components/Credit.astro";
 import TrailCard from "../../components/TrailCard.astro";
 import { brand } from "../../brand";
-import { trails, regions, regionSlug, nearestTrails, kmToMiles, mToFeet } from "../../data/trails";
+import PostGrid from "../../components/PostGrid.astro";
+import { trails, regions, regionSlug, countries, nearestTrails, kmToMiles, mToFeet } from "../../data/trails";
+import { postsLinkingTo } from "../../lib/blog";
 import { events } from "../../data/events";
 import { ogImage } from "../../lib/images";
 import type { Trail } from "../../data/types";
@@ -14,18 +16,28 @@ export function getStaticPaths() {
   return [
     ...trails.map((trail) => ({ params: { slug: trail.slug }, props: { trail } })),
     ...regions.map((region) => ({ params: { slug: region.slug }, props: { region } })),
+    ...countries.map((country) => ({ params: { slug: country.slug }, props: { country } })),
   ];
 }
 
-const { trail, region } = Astro.props as { trail?: Trail; region?: (typeof regions)[number] };
+const { trail, region, country } = Astro.props as { trail?: Trail; region?: (typeof regions)[number]; country?: (typeof countries)[number] };
+// GPX routes are built by scripts/build-gpx.mjs into public/gpx/; routes.json lists the trails that have one.
+const routeFiles = import.meta.glob("../../data/routes.json", { eager: true, import: "default" });
+const routes = (Object.values(routeFiles)[0] ?? {}) as Record<string, { routedKm?: number; note?: string }>;
+const route = trail ? routes[trail.slug] : undefined;
+const blogPosts = trail ? await postsLinkingTo(`/trails/${trail.slug}/`) : [];
+const countryOf = trail ? countries.find((c) => c.name === trail.country) : undefined;
 const num = (n: number) => Math.round(n).toLocaleString("en");
-const regionTrails = region ? trails.filter((t) => t.region === region.name) : [];
+const regionTrails = region ? trails.filter((t) => t.region === region.name) : country ? country.trails : [];
 const near = trail ? nearestTrails(trail) : [];
 const related = trail ? events.filter((e) => e.relatedTrail === trail.slug) : [];
 const km = trail?.lengthKm ?? 0;
 const crumbs = trail
   ? [{ label: "Trails", href: "/trails/" }, { label: trail.region, href: `/trails/${regionSlug(trail.region)}/` }, { label: trail.name }]
-  : [{ label: "Trails", href: "/trails/" }, { label: region!.name }];
+  : region
+    ? [{ label: "Trails", href: "/trails/" }, { label: region.name }]
+    : [{ label: "Trails", href: "/trails/" }, { label: country!.trails[0].region, href: `/trails/${regionSlug(country!.trails[0].region)}/` }, { label: country!.name }];
+const placeName = region?.name ?? country?.label ?? "";
 const schema = trail
   ? [{
       "@type": ["TouristAttraction", "Place"],
@@ -41,7 +53,7 @@ const schema = trail
     }]
   : [{
       "@type": "ItemList",
-      name: `Best driving roads in ${region!.name}`,
+      name: `Best driving roads in ${placeName}`,
       itemListElement: regionTrails.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: `${brand.url}/trails/${t.slug}/` })),
     }];
 ---
@@ -86,6 +98,7 @@ const schema = trail
               <li>{trail.lat.toFixed(4)}, {trail.lng.toFixed(4)}<small>Coordinates of the key point on the route</small></li>
               <li><a href={`https://www.google.com/maps/search/?api=1&query=${trail.lat},${trail.lng}`} rel="noopener">Open in Google Maps</a></li>
               <li><a href={`https://www.openstreetmap.org/?mlat=${trail.lat}&mlon=${trail.lng}#map=11/${trail.lat}/${trail.lng}`} rel="noopener">Open in OpenStreetMap</a></li>
+              {route && <li><a href={`/gpx/${trail.slug}.gpx`} download>Download the GPX route</a><small>{route.note ? `${route.note}. ` : ""}{route.routedKm ? `${route.routedKm} km. ` : ""}For satnavs, phones and route planners.</small></li>}
             </ul>
             {trail.links.length > 0 && (
               <>
@@ -101,6 +114,7 @@ const schema = trail
             )}
             <h2>Plan the trip</h2>
             <ul>
+              {countryOf && <li><a href={`/trails/${countryOf.slug}/`}>More driving roads in {countryOf.label}</a></li>}
               <li><a href="/guides/">Road trip and preparation guides</a></li>
               <li><a href="/models/">Which model suits this road?</a></li>
             </ul>
@@ -108,6 +122,14 @@ const schema = trail
         </div>
       </div>
     </article>
+    {blogPosts.length > 0 && (
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head"><h2>{trail.name} on the blog</h2><a class="more" href="/blog/category/road-spotlight/">All road spotlights →</a></div>
+          <PostGrid posts={blogPosts.slice(0, 3)} eagerCount={0} />
+        </div>
+      </section>
+    )}
     <section class="section">
       <div class="wrap">
         <div class="section-head"><h2>Nearest trails</h2><a class="more" href={`/trails/${regionSlug(trail.region)}/`}>More in {trail.region} →</a></div>
@@ -117,20 +139,23 @@ const schema = trail
   </Base>
 ) : (
   <Base
-    title={`Best Driving Roads in ${region!.name} for Your ${brand.marque}`}
-    description={`The best driving roads in ${region!.name} for your ${brand.marque}: ${regionTrails.slice(0, 4).map((t) => t.name).join(", ")} and more.`}
+    title={`Best Driving Roads in ${placeName} for Your ${brand.marque}`}
+    description={`The best driving roads in ${placeName} for your ${brand.marque}: ${regionTrails.slice(0, 4).map((t) => t.name).join(", ")}${regionTrails.length > 4 ? " and more" : ""}.`}
     image={`trail-${regionTrails[0].slug}`}
     crumbs={crumbs}
     schema={schema}
   >
     <div class="wrap page-head">
       <Crumbs items={crumbs} />
-      <h1>Driving roads in {region!.name}</h1>
-      <p class="lead">{region!.blurb}</p>
+      <h1>Driving roads in {placeName}</h1>
+      <p class="lead">{region ? region.blurb : `${regionTrails.length} roads in ${placeName} worth planning a trip around in your ${brand.marque}: ${regionTrails.map((t) => t.name).join(", ")}.`}</p>
     </div>
     <div class="wrap">
       <ul class="pills">
-        {regions.map((r) => <li><a href={`/trails/${r.slug}/`} aria-current={r.slug === region!.slug ? "page" : undefined}>{r.name}</a></li>)}
+        {regions.map((r) => <li><a href={`/trails/${r.slug}/`} aria-current={r.slug === region?.slug ? "page" : undefined}>{r.name}</a></li>)}
+      </ul>
+      <ul class="pills">
+        {countries.map((c) => <li><a href={`/trails/${c.slug}/`} aria-current={c.slug === country?.slug ? "page" : undefined}>{c.name}<small>{c.trails.length}</small></a></li>)}
       </ul>
       <ul class="grid" style="margin-top:1.5rem">{regionTrails.map((t, i) => <TrailCard trail={t} eager={i < 3} />)}</ul>
     </div>

@@ -2,8 +2,8 @@
 title: "Wet Mode Explained: How the 992 Listens for Water on the Road"
 description: "The 992 911 hears spray in its wheel arches and suggests Wet mode. What the system detects, what it changes, and what it cannot do on a wet winter road."
 date: 2026-11-25
-image: model-911-992
-imageAlt: "A white Porsche 911 Carrera S of the 992 generation parked in the rain"
+image: post-porsche-wet-mode
+imageAlt: "A grey Porsche 911 on a rain-soaked mountain road"
 category: Tech
 ---
 

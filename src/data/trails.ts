@@ -13,6 +13,16 @@ export const regions: { name: Region; slug: string; blurb: string }[] = [
   { name: "South America", slug: "south-america", blurb: "The stacked hairpins of southern Brazil's Serra Geral." },
 ];
 
+/** URL slug for a country name ("United Kingdom" -> "united-kingdom"). */
+export const countrySlug = (name: string) =>
+  name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
+
+/** Countries with at least two trails get their own hub page at /trails/<country>/. */
+export const countries = [...new Set(trails.map((t) => t.country))]
+  .map((name) => ({ name, slug: countrySlug(name), label: /^(United|Isle|Netherlands|Czech|Philippines)/.test(name) ? `the ${name}` : name, trails: trails.filter((t) => t.country === name) }))
+  .filter((c) => c.trails.length >= 2)
+  .sort((a, b) => b.trails.length - a.trails.length || a.name.localeCompare(b.name));
+
 export const trailBySlug = (slug: string) => trails.find((t) => t.slug === slug);
 export const regionSlug = (name: Region) => regions.find((r) => r.name === name)!.slug;
 

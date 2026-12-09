@@ -37,6 +37,7 @@ export const models: Model[] = [
   },
   {
     slug: "911-classic",
+    seoTitle: "Classic Porsche 911 (1964–1989): Original, Carrera RS, SC, 3.2 and 930 Turbo Guide",
     name: "Porsche 911 (original and G-series)",
     years: "1964–1989",
     type: "Rear-engined 2+2 coupé, Targa and cabriolet",
@@ -303,6 +304,7 @@ export const models: Model[] = [
   },
   {
     slug: "718-981",
+    seoTitle: "Porsche Boxster and Cayman 981 and 718 (2012–2025): Buying Guide and Specs",
     name: "Porsche Boxster and Cayman (981 and 718)",
     years: "2012–2025",
     type: "Mid-engined two-seat roadster and coupé",

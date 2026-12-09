@@ -1,0 +1,48 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Crumbs from "../../../components/Crumbs.astro";
+import PostGrid from "../../../components/PostGrid.astro";
+import { brand } from "../../../brand";
+import { allPosts, categories } from "../../../lib/blog";
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  return categories
+    .map((category) => ({ category, posts: posts.filter((p) => p.data.category === category.name) }))
+    .filter(({ posts }) => posts.length > 0)
+    .map(({ category, posts }) => ({ params: { category: category.slug }, props: { category, posts } }));
+}
+
+const { category, posts } = Astro.props;
+const all = await allPosts();
+const used = categories.filter((c) => all.some((p) => p.data.category === c.name));
+const crumbs = [{ label: "Blog", href: "/blog/" }, { label: category.name }];
+const heading = category.name === "Road spotlight" ? "Road spotlights" : category.name;
+const schema = [{
+  "@type": "CollectionPage",
+  name: `${heading} · ${brand.name}`,
+  url: `${brand.url}/blog/category/${category.slug}/`,
+  hasPart: posts.slice(0, 20).map((p) => ({ "@type": "BlogPosting", headline: p.data.title, url: `${brand.url}/blog/${p.id}/`, datePublished: p.data.date.toISOString() })),
+}];
+---
+
+<Base
+  title={category.title.replace("{marque}", brand.marque)}
+  description={`${category.blurb} ${posts.length} posts from the ${brand.name} blog.`.slice(0, 160)}
+  image={posts[0].data.image}
+  crumbs={crumbs}
+  schema={schema}
+>
+  <div class="wrap page-head">
+    <Crumbs items={crumbs} />
+    <h1>{heading}</h1>
+    <p class="lead">{category.blurb}</p>
+    <ul class="pills" style="margin-top:1.4rem">
+      <li><a href="/blog/">All posts</a></li>
+      {used.map((c) => <li><a href={`/blog/category/${c.slug}/`} aria-current={c.slug === category.slug ? "page" : undefined}>{c.name}</a></li>)}
+    </ul>
+  </div>
+  <div class="wrap">
+    <PostGrid posts={posts} />
+  </div>
+</Base>

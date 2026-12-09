@@ -1,9 +1,9 @@
 ---
-title: "PASM Explained: How Porsche's Adaptive Dampers Work"
+title: "Porsche PASM Explained: What Active Suspension Management Does"
 description: "PASM arrived with the 997 in 2004 and is now on most Porsches. What the adaptive dampers do, what Normal and Sport change, and what PASM Sport adds."
 date: 2026-11-11
-image: model-911-997
-imageAlt: "A white Porsche 911 Carrera S of the 997 generation"
+image: post-porsche-pasm
+imageAlt: "A red Porsche 911 on a bumpy autumn country road"
 category: Tech
 ---
 

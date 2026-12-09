@@ -11,10 +11,13 @@ export const events: EventItem[] = [
     where: "Tasmania, Australia",
     when: "November (returned in 2025 after a two-year pause)",
     summary:
-      "The best-known tarmac rally in the world, first run in 1992 over closed public roads across Tasmania. After fatal accidents in 2021 and 2022 the event was suspended and its rules were reviewed; it returned in a revised format in November 2025. The 2026 edition runs in November from Launceston to Hobart and adds a three-day Targa Trofeo sub-event in the north of the island.",
+      "The best-known tarmac rally in the world, first run in 1992 over closed public roads across Tasmania. After fatal accidents in 2021 and 2022 the event was suspended and its rules were reviewed; it returned in a revised format in November 2025. The 2026 edition ran from Launceston to Hobart in November with a three-day Targa Trofeo sub-event in the north of the island, and the 2027 event is set for 17 to 21 November.",
     marque:
       "No marque has a stronger record here. Jim Richards and Barry Oliver won the event eight times in Porsches, and 911s of every generation fill the entry list. The touring categories let you drive the closed stages at a controlled pace in a standard road car, and Porsche clubs have often entered as groups.",
     url: "https://targa.com.au/",
+    editions: [
+      { start: "2027-11-17", end: "2027-11-21", source: "https://targa.com.au/dates" },
+    ],
     image: "event-targa-tasmania",
     imageAlt: "A competition car on a closed-road stage of Targa Tasmania",
     relatedTrail: "lyell-highway-tasmania",
@@ -32,6 +35,9 @@ export const events: EventItem[] = [
     marque:
       "The stages run through small towns with tight junctions and narrow streets, where an older, narrower 911 or a Cayman is easier to place than a current wide-body car. The event has always welcomed entry-level crews, with a time-speed-distance class that does not need a fully prepared rally car.",
     url: "https://targanfld.com/",
+    editions: [
+      { start: "2027-09-16", end: "2027-09-24", source: "https://targanfld.com/pages/entry-fees-info" },
+    ],
     image: "event-targa-newfoundland",
     imageAlt: "A rally car at speed on a wet stage of Targa Newfoundland",
     relatedTrail: "cabot-trail",
@@ -76,7 +82,7 @@ export const events: EventItem[] = [
     name: "Adelaide Rally",
     kind: "Tarmac rally",
     where: "Adelaide Hills, South Australia",
-    when: "Late November",
+    when: "November",
     summary:
       "A tarmac rally through the Adelaide Hills that grew out of the Classic Adelaide. It combines competitive closed-road stages with large touring categories and a street party in the city's east end.",
     marque:
@@ -137,12 +143,15 @@ export const events: EventItem[] = [
     name: "Luftgekühlt",
     kind: "Gathering",
     where: "United States (location changes each year)",
-    when: "Usually autumn; Luft 12 is on 10 October 2026 near Atlanta",
+    when: "Usually autumn; Luft 13 is on 2 October 2027 at Mare Island, California",
     summary:
-      "A curated show of air-cooled Porsches, founded in Los Angeles in 2014 by the racing driver Patrick Long and the creative director Howie Idelson. Each edition takes over an unusual venue, from a lumber yard to a film studio backlot, and the cars are arranged as much for how they look together as for what they are. Luft 12 is scheduled for Saturday 10 October 2026 at the Town at Trilith in Fayetteville, Georgia, south of Atlanta.",
+      "A curated show of air-cooled Porsches, founded in Los Angeles in 2014 by the racing driver Patrick Long and the creative director Howie Idelson. Each edition takes over an unusual venue, from a lumber yard to a film studio backlot, and the cars are arranged as much for how they look together as for what they are. Luft 12 was held on 10 October 2026 at the Town at Trilith in Fayetteville, Georgia, and Luft 13 is set for 2 October 2027 at Mare Island, California.",
     marque:
       "The name is German for 'air-cooled', so the show covers the 356, 914 and every 911 up to the 993, along with air-cooled racing cars. Tickets are sold in advance and have sold out in past years. The venue changes, so check the organisers' site before making plans.",
     url: "https://luftgekuhlt.com/",
+    editions: [
+      { start: "2027-10-02", end: "2027-10-02", source: "https://luftgekuhlt.com/" },
+    ],
     image: "event-luftgekuhlt",
     imageAlt: "Aerial view of the Porsche Cars North America headquarters and Experience Center in Atlanta, the city hosting Luftgekühlt in 2026",
   },
@@ -166,13 +175,23 @@ export const events: EventItem[] = [
     name: "Porsche Mobil 1 Supercup",
     kind: "Race series",
     where: "European Formula 1 circuits",
-    when: "May to September",
+    when: "June to October",
     summary:
       "Porsche's international one-make series, run since 1993 as a support race at Formula 1 Grands Prix in Europe. Every driver uses an identical 911 Cup car. The 2026 season comprised seven race weekends, including Monaco, Spa-Francorchamps, Zandvoort and a finale at Monza.",
     marque:
       "The top step of Porsche's one-make ladder and the closest racing you will see between 911s. Because the series travels with Formula 1, tickets are Grand Prix tickets. A round at Spa or the Red Bull Ring combines well with a road trip through the Ardennes or the Alps.",
     url: "https://racing.porsche.com/",
     urlLabel: "Porsche Motorsport",
+    editions: [
+      { start: "2027-06-03", end: "2027-06-06", source: "https://racing.porsche.com/series/mobil-1-supercup" },
+      { start: "2027-06-18", end: "2027-06-20", source: "https://racing.porsche.com/series/mobil-1-supercup" },
+      { start: "2027-07-09", end: "2027-07-11", source: "https://racing.porsche.com/series/mobil-1-supercup" },
+      { start: "2027-07-23", end: "2027-07-25", source: "https://racing.porsche.com/series/mobil-1-supercup" },
+      { start: "2027-07-30", end: "2027-08-01", source: "https://racing.porsche.com/series/mobil-1-supercup" },
+      { start: "2027-09-03", end: "2027-09-05", source: "https://racing.porsche.com/series/mobil-1-supercup" },
+      { start: "2027-09-10", end: "2027-09-12", source: "https://racing.porsche.com/series/mobil-1-supercup" },
+      { start: "2027-10-01", end: "2027-10-03", source: "https://racing.porsche.com/series/mobil-1-supercup" },
+    ],
     image: "event-supercup",
     imageAlt: "Porsche 911 GT3 Cup cars following the safety car at the Hungaroring during a Porsche Supercup race in 2019",
     relatedTrail: "nurburgring-nordschleife",
@@ -189,6 +208,28 @@ export const events: EventItem[] = [
       "The most accessible way to watch 911s raced hard at a circuit near you, usually on a ticket that also covers a touring car or GT meeting. Many drivers who went on to factory careers started here.",
     url: "https://racing.porsche.com/",
     urlLabel: "Porsche Motorsport",
+    editions: [
+      { start: "2027-01-27", end: "2027-01-29", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-carrera-cup-north-america-calendar-announced.html" },
+      { start: "2027-03-17", end: "2027-03-19", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-carrera-cup-north-america-calendar-announced.html" },
+      { start: "2027-04-09", end: "2027-04-11", source: "https://newsroom.porsche.com/en/2026/motorsports/porsche-sixt-carrera-cup-deutschland-preview-hockenheimring-43415.html" },
+      { start: "2027-04-16", end: "2027-04-18", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-carrera-cup-north-america-calendar-announced.html" },
+      { start: "2027-04-23", end: "2027-04-25", source: "https://newsroom.porsche.com/en/2026/motorsports/porsche-sixt-carrera-cup-deutschland-preview-hockenheimring-43415.html" },
+      { start: "2027-05-07", end: "2027-05-09", source: "https://newsroom.porsche.com/it/2026/motorsport/Porsche-Carrera-Cup-Italia,-una-notte-speciale-ha-incoronato-i-campioni-della-ventesima-edizione.html" },
+      { start: "2027-05-21", end: "2027-05-23", source: "https://racing.porsche.com/series/carrera-cup-japan" },
+      { start: "2027-05-28", end: "2027-05-30", source: "https://newsroom.porsche.com/it/2026/motorsport/Porsche-Carrera-Cup-Italia,-una-notte-speciale-ha-incoronato-i-campioni-della-ventesima-edizione.html" },
+      { start: "2027-06-25", end: "2027-06-27", source: "https://newsroom.porsche.com/it/2026/motorsport/Porsche-Carrera-Cup-Italia,-una-notte-speciale-ha-incoronato-i-campioni-della-ventesima-edizione.html" },
+      { start: "2027-07-02", end: "2027-07-04", source: "https://newsroom.porsche.com/en/2026/motorsports/porsche-sixt-carrera-cup-deutschland-preview-hockenheimring-43415.html" },
+      { start: "2027-08-06", end: "2027-08-08", source: "https://newsroom.porsche.com/en/2026/motorsports/porsche-sixt-carrera-cup-deutschland-preview-hockenheimring-43415.html" },
+      { start: "2027-08-20", end: "2027-08-22", source: "https://newsroom.porsche.com/en/2026/motorsports/porsche-sixt-carrera-cup-deutschland-preview-hockenheimring-43415.html" },
+      { start: "2027-09-03", end: "2027-09-05", source: "https://racing.porsche.com/series/carrera-cup-japan" },
+      { start: "2027-09-17", end: "2027-09-19", source: "https://newsroom.porsche.com/en/2026/motorsports/porsche-sixt-carrera-cup-deutschland-preview-hockenheimring-43415.html" },
+      { start: "2027-09-24", end: "2027-09-25", source: "https://racing.porsche.com/series/carrera-cup-japan" },
+      { start: "2027-09-24", end: "2027-09-26", source: "https://newsroom.porsche.com/en/2026/motorsports/porsche-sixt-carrera-cup-deutschland-preview-hockenheimring-43415.html" },
+      { start: "2027-10-06", end: "2027-10-08", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-carrera-cup-north-america-calendar-announced.html" },
+      { start: "2027-10-08", end: "2027-10-10", source: "https://newsroom.porsche.com/en/2026/motorsports/porsche-sixt-carrera-cup-deutschland-preview-hockenheimring-43415.html" },
+      { start: "2027-10-15", end: "2027-10-17", source: "https://newsroom.porsche.com/it/2026/motorsport/Porsche-Carrera-Cup-Italia,-una-notte-speciale-ha-incoronato-i-campioni-della-ventesima-edizione.html" },
+      { start: "2027-10-29", end: "2027-10-31", source: "https://newsroom.porsche.com/it/2026/motorsport/Porsche-Carrera-Cup-Italia,-una-notte-speciale-ha-incoronato-i-campioni-della-ventesima-edizione.html" },
+    ],
     image: "event-carrera-cup",
     imageAlt: "Two Porsche 911 Cup cars racing at Thruxton in the 2026 Porsche Carrera Cup Great Britain",
   },
@@ -199,11 +240,25 @@ export const events: EventItem[] = [
     where: "Regional series in Europe, North America and elsewhere",
     when: "Spring to autumn (varies by region)",
     summary:
-      "The entry level of Porsche's one-make racing, aimed at amateur drivers. Sprint Challenge series run in several regions with 911 Cup and 718 Cayman GT4 Clubsport cars, and in Germany the Porsche Sports Cup offers sprint and endurance races together with timed sessions for road-registered cars. In North America, the Porsche Club of America's Club Racing programme fills a similar role.",
+      "The entry level of Porsche's one-make racing, aimed at amateur drivers. Sprint Challenge series run in several regions with 911 Cup and 718 Cayman GT4 Clubsport cars, and in Germany the Porsche Sports Cup offered sprint and endurance races together with timed sessions for road-registered cars until 2026, when Porsche replaced it with a new Sprint Challenge Germany for 2027. In North America, the Porsche Club of America's Club Racing programme fills a similar role.",
     marque:
-      "If you want to go beyond track days, this is where the factory ladder starts. The Sports Cup in particular has had classes for standard road-going GT cars, so you can take part in the car you drove to the circuit. Regulations and eligibility change, so check with the organiser for your region.",
+      "If you want to go beyond track days, this is where the factory ladder starts. The German Sports Cup had classes for standard road-going GT cars, so you could take part in the car you drove to the circuit; check whether its 2027 replacement keeps them. Regulations and eligibility change, so check with the organiser for your region.",
     url: "https://racing.porsche.com/",
     urlLabel: "Porsche Motorsport",
+    editions: [
+      { start: "2027-01-23", end: "2027-01-24", source: "https://racing.porsche.com/series/sprint-challenge-southern-europe" },
+      { start: "2027-01-29", end: "2027-01-30", source: "https://racing.porsche.com/series/sprint-challenge-southern-europe" },
+      { start: "2027-02-13", end: "2027-02-14", source: "https://racing.porsche.com/series/sprint-challenge-southern-europe" },
+      { start: "2027-02-19", end: "2027-02-20", source: "https://racing.porsche.com/series/sprint-challenge-southern-europe" },
+      { start: "2027-02-26", end: "2027-02-28", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-sprint-challenge-north-america-endurance-challenge-calendars-released.html" },
+      { start: "2027-03-26", end: "2027-03-28", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-sprint-challenge-north-america-endurance-challenge-calendars-released.html" },
+      { start: "2027-04-09", end: "2027-04-11", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-sprint-challenge-north-america-endurance-challenge-calendars-released.html" },
+      { start: "2027-05-21", end: "2027-05-23", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-sprint-challenge-north-america-endurance-challenge-calendars-released.html" },
+      { start: "2027-06-11", end: "2027-06-13", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-sprint-challenge-north-america-endurance-challenge-calendars-released.html" },
+      { start: "2027-07-02", end: "2027-07-04", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-sprint-challenge-north-america-endurance-challenge-calendars-released.html" },
+      { start: "2027-08-06", end: "2027-08-08", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-sprint-challenge-north-america-endurance-challenge-calendars-released.html" },
+      { start: "2027-09-10", end: "2027-09-12", source: "https://newsroom.porsche.com/en_US/2026/motorsport/2027-porsche-sprint-challenge-north-america-endurance-challenge-calendars-released.html" },
+    ],
     image: "event-sprint-challenge",
     imageAlt: "The start of a Porsche Sprint Challenge race at the Nürburgring with a full grid of 911 Cup cars",
     relatedTrail: "nurburgring-nordschleife",
@@ -221,6 +276,9 @@ export const events: EventItem[] = [
     marque:
       "Porsche has won the 24 Hours outright more often than any other manufacturer, and the grids here show it: 917s and 911 RSRs in the Heritage years, 935s, 956s and 962s in the Legend years. Club parking inside the circuit is a show in itself, and Porsche clubs bring some of the largest contingents.",
     url: "https://www.lemansclassic.com/en/",
+    editions: [
+      { start: "2027-07-01", end: "2027-07-04", source: "https://www.lemansclassic.com/en/" },
+    ],
     image: "event-le-mans-classic",
     imageAlt: "Rows of Porsches in a club parking area at Le Mans Classic in 2018",
   },
@@ -237,6 +295,9 @@ export const events: EventItem[] = [
     marque:
       "The Porsche Museum usually sends cars from its collection to run on the hill, often with the drivers who raced them. The Goodwood Revival in September and the Members' Meeting in spring are the places to see 904s, 906s and early 911s raced in period style. Book early; tickets sell out.",
     url: "https://www.goodwood.com/motorsport/festival-of-speed/",
+    editions: [
+      { start: "2027-07-15", end: "2027-07-18", source: "https://www.goodwood.com/grr/event-coverage/festival-of-speed/2027-fos-dates-revealed/" },
+    ],
     image: "event-goodwood",
     imageAlt: "A Gulf-liveried Porsche 917K in the paddock at the Goodwood Festival of Speed in 2011",
   },
@@ -253,6 +314,9 @@ export const events: EventItem[] = [
     marque:
       "Porsches have a long record of class wins on the mountain, notably in the hands of Jeff Zwart, and the event has run a one-make class for the Cayman GT4 Clubsport. You can drive the same road as a visitor on most days of the year, at tourist speeds. The thin air at the top costs a naturally aspirated engine well over a third of its power; a turbocharged car loses far less.",
     url: "https://ppihc.org/",
+    editions: [
+      { start: "2027-06-27", end: "2027-06-27", source: "https://ppihc.org/save-the-date-race-to-the-clouds-set-for-june-27-2027/" },
+    ],
     image: "event-pikes-peak",
     imageAlt: "The Pikes Peak Highway curving through pine forest",
     relatedTrail: "million-dollar-highway",

@@ -2,8 +2,8 @@
 title: "New PCM for the 911, Taycan, Panamera and Cayenne: What Changes"
 description: "Porsche has announced a new generation of PCM infotainment for four model lines, with faster hardware, an app store and an AI-based voice assistant."
 date: 2026-11-07
-image: model-911-992
-imageAlt: "A white Porsche 911 Carrera S of the 992 generation parked in the rain"
+image: post-porsche-pcm
+imageAlt: "A modern Porsche dashboard at night with the central touchscreen lit"
 category: News
 ---
 

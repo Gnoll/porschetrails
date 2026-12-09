@@ -2,8 +2,8 @@
 title: "Butzi Porsche: The Designer Who Drew the 911"
 description: "Ferdinand Alexander 'Butzi' Porsche was born on 11 December 1935. He shaped the 911 and the 904, then founded Porsche Design in 1972."
 date: 2026-12-06
-image: misc-porsche-901
-imageAlt: "A white early Porsche 911 in unrestored condition, with worn paint and rust on the front bumper, displayed on grass"
+image: post-911-design-sketch
+imageAlt: "A 1960s design studio with a sketch of an early fastback coupe on a drawing board"
 category: History
 ---
 
