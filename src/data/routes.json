@@ -1,0 +1,543 @@
+{
+  "stelvio-pass": {
+    "waypoints": [
+      [46.6171, 10.5917],
+      [46.553, 10.5125],
+      [46.52862, 10.45321],
+      [46.467, 10.372]
+    ],
+    "note": "Prato allo Stelvio → Bormio, via Trafoi and the Stelvio summit",
+    "routedKm": 46.3
+  },
+  "transfagarasan": {
+    "waypoints": [
+      [45.7263, 24.5745],
+      [45.6033, 24.617],
+      [45.36636, 24.63143],
+      [45.3503, 24.6325]
+    ],
+    "note": "Cârțișoara → Poenari Fortress, via Bâlea Lake and across the Vidraru Dam",
+    "routedKm": 90.2
+  },
+  "grossglockner-high-alpine-road": {
+    "waypoints": [
+      [47.2257, 12.8256],
+      [47.08119, 12.84259],
+      [47.0385, 12.8408]
+    ],
+    "note": "Fusch → Heiligenblut, via the Hochtor",
+    "routedKm": 43.1
+  },
+  "furka-grimsel-susten-loop": {
+    "waypoints": [
+      [46.6355, 8.594],
+      [46.57269, 8.41518],
+      [46.56152, 8.3377],
+      [46.72912, 8.44652],
+      [46.70685, 8.59958],
+      [46.6355, 8.594]
+    ],
+    "note": "Andermatt → Andermatt, via the Furka, Grimsel and Susten passes",
+    "routedKm": 121.1
+  },
+  "col-de-turini": {
+    "waypoints": [
+      [43.8786, 7.4498],
+      [43.9413, 7.4132],
+      [43.97757, 7.3916],
+      [43.9899, 7.3311]
+    ],
+    "note": "Sospel → La Bollène-Vésubie, via Moulinet and the Col de Turini",
+    "routedKm": 37.5
+  },
+  "route-napoleon": {
+    "waypoints": [
+      [43.5688, 7.0741],
+      [43.6204, 6.9704],
+      [43.6589, 6.9239],
+      [43.75104, 6.72986],
+      [43.8465, 6.5135],
+      [43.87947, 6.44211],
+      [43.9531, 6.3684],
+      [44.0918, 6.2346],
+      [44.13694, 5.95695],
+      [44.1964, 5.9444],
+      [44.20353, 5.93612],
+      [44.2919, 5.8978],
+      [44.4619, 6.0551],
+      [44.5612, 6.0821],
+      [44.818, 5.948],
+      [44.9038, 5.7872],
+      [45.0257, 5.773],
+      [45.0758, 5.7716],
+      [45.1876, 5.7358]
+    ],
+    "note": "Golfe-Juan → Grenoble, via Grasse, Castellane, Digne, Sisteron and Gap",
+    "routedKm": 338.6
+  },
+  "route-des-grandes-alpes": {
+    "waypoints": [
+      [46.3731, 6.4779],
+      [46.18, 6.7091],
+      [46.16038, 6.66908],
+      [46.0603, 6.5804],
+      [45.99223, 6.47569],
+      [45.9419, 6.4272],
+      [45.87228, 6.46487],
+      [45.8176, 6.5143],
+      [45.7172, 6.5745],
+      [45.69133, 6.69062],
+      [45.6186, 6.7695],
+      [45.4496, 6.9787],
+      [45.41711, 7.03085],
+      [45.2853, 6.8767],
+      [45.2027, 6.44461],
+      [45.165, 6.4296],
+      [45.06414, 6.40786],
+      [45.03523, 6.40511],
+      [44.8984, 6.6436],
+      [44.81966, 6.73498],
+      [44.6598, 6.6494],
+      [44.5388, 6.70284],
+      [44.3862, 6.6514],
+      [44.25914, 6.74397],
+      [44.0902, 6.8529],
+      [44.09562, 6.93014],
+      [44.10023, 7.02293],
+      [44.0833, 7.1047],
+      [43.7009, 7.2684]
+    ],
+    "note": "Thonon-les-Bains → Nice, via the Colombière, Aravis, Roselend, Iseran, Galibier, Izoard, Vars and Cayolle",
+    "routedKm": 652.6
+  },
+  "black-forest-high-road": {
+    "waypoints": [
+      [48.76, 8.24],
+      [48.6749, 8.2301],
+      [48.5979, 8.201],
+      [48.5614, 8.2221],
+      [48.4638, 8.4112]
+    ],
+    "note": "Baden-Baden → Freudenstadt, via Bühlerhöhe, Mummelsee and Ruhestein",
+    "routedKm": 65.7
+  },
+  "great-dolomites-road": {
+    "waypoints": [
+      [46.4983, 11.3548],
+      [46.4093, 11.5759],
+      [46.4043, 11.609],
+      [46.48755, 11.81219],
+      [46.4972, 11.8741],
+      [46.51875, 12.00843],
+      [46.5383, 12.1357]
+    ],
+    "note": "Bolzano → Cortina d'Ampezzo, via Lake Carezza and the Costalunga, Pordoi and Falzarego passes",
+    "routedKm": 109.4
+  },
+  "targa-florio-circuit": {
+    "waypoints": [
+      [37.94815, 13.78573],
+      [37.9039, 13.8154],
+      [37.8211, 13.8902],
+      [37.8567, 13.9068],
+      [37.9215, 13.9375],
+      [37.9924, 13.8862],
+      [37.94815, 13.78573]
+    ],
+    "note": "Floriopoli → Floriopoli, via Cerda, Caltavuturo, Scillato, Collesano, Campofelice and the Buonfornello straight",
+    "routedKm": 71
+  },
+  "atlantic-ocean-road": {
+    "waypoints": [
+      [63.0033, 7.2945],
+      [63.0137, 7.4449]
+    ],
+    "note": "Vevang → Kårvåg, over the Storseisundet Bridge",
+    "routedKm": 9
+  },
+  "trollstigen": {
+    "waypoints": [
+      [62.5682, 7.6868],
+      [62.453, 7.664],
+      [62.2981, 7.2624]
+    ],
+    "note": "Åndalsnes → Valldal, via the Trollstigen hairpins",
+    "routedKm": 54.9
+  },
+  "north-coast-500": {
+    "waypoints": [
+      [57.47643, -4.22564],
+      [57.6162, -4.6895],
+      [57.5802, -5.0726],
+      [57.4001, -5.493],
+      [57.41878, -5.60272],
+      [57.40768, -5.67497],
+      [57.4328, -5.8147],
+      [57.5235, -5.6496],
+      [57.5446, -5.5104],
+      [57.604, -5.303],
+      [57.728, -5.6903],
+      [57.7657, -5.604],
+      [57.75301, -5.01042],
+      [57.8958, -5.1602],
+      [58.0659, -4.973],
+      [58.1729, -5.0031],
+      [58.1524, -5.2406],
+      [58.2427, -5.2013],
+      [58.25736, -5.02379],
+      [58.3505, -5.1547],
+      [58.37385, -5.01692],
+      [58.5685, -4.747],
+      [58.4796, -4.4173],
+      [58.528, -4.2226],
+      [58.5586, -3.776],
+      [58.5952, -3.6581],
+      [58.5947, -3.5206],
+      [58.6373, -3.069],
+      [58.4426, -3.0916],
+      [58.1168, -3.6517],
+      [57.8797, -4.0279],
+      [57.8119, -4.0551],
+      [57.47643, -4.22564]
+    ],
+    "note": "Inverness → Inverness, clockwise via Applecross, Torridon, Ullapool, Lochinver, Kylesku, Durness, Thurso, John o' Groats and Wick",
+    "routedKm": 816.6
+  },
+  "evo-triangle": {
+    "waypoints": [
+      [53.0252, -3.5604],
+      [53.0496, -3.6834],
+      [53.11834, -3.56662],
+      [53.0252, -3.5604]
+    ],
+    "note": "Cerrigydrudion → Cerrigydrudion, via the A5 to Pentrefoelas, the A543 and the B4501 past Llyn Brenig",
+    "routedKm": 34.5
+  },
+  "black-mountain-pass": {
+    "waypoints": [
+      [51.9955, -3.7977],
+      [51.938, -3.8838],
+      [51.858, -3.848],
+      [51.8122, -3.8677]
+    ],
+    "note": "Llandovery → Brynamman, via Llangadog and the A4069 over the Black Mountain",
+    "routedKm": 30.1
+  },
+  "isle-of-man-mountain-course": {
+    "waypoints": [
+      [54.16686, -4.4804],
+      [54.16352, -4.48706],
+      [54.15577, -4.50142],
+      [54.16138, -4.50562],
+      [54.17022, -4.52581],
+      [54.177, -4.553],
+      [54.20319, -4.62951],
+      [54.2839, -4.5905],
+      [54.3119, -4.543],
+      [54.3197, -4.4896],
+      [54.31289, -4.38499],
+      [54.248, -4.463],
+      [54.20715, -4.46737],
+      [54.16686, -4.4804]
+    ],
+    "note": "Douglas TT Grandstand → Douglas TT Grandstand, via Bray Hill, Ballacraine, Kirk Michael, Ramsey and the Mountain",
+    "routedKm": 63.5
+  },
+  "stuttgart-porsche-loop": {
+    "waypoints": [
+      [48.835, 9.1523],
+      [48.7693, 9.0385],
+      [48.7495, 9.0363],
+      [48.755, 9.0903],
+      [48.756, 9.0794],
+      [48.7693, 9.0385],
+      [48.8013, 9.015],
+      [48.8081, 8.9453],
+      [48.8418, 8.9216],
+      [48.8352, 8.9126],
+      [48.8059, 8.8619],
+      [48.835, 9.1523]
+    ],
+    "note": "Porscheplatz → Porscheplatz, via a lap of the Solitude circuit, Leonberg, Rutesheim, Weissach, Flacht, Heimsheim and the A8",
+    "routedKm": 85.9
+  },
+  "n222-douro-valley": {
+    "waypoints": [
+      [41.1637, -7.7876],
+      [41.1517, -7.6797],
+      [41.18828, -7.54274]
+    ],
+    "note": "Peso da Régua → Pinhão, along the N222 on the south bank",
+    "routedKm": 28.2
+  },
+  "sa-calobra": {
+    "waypoints": [
+      [39.8205, 2.833],
+      [39.8514, 2.8004]
+    ],
+    "note": "Coll dels Reis turn-off from the Ma-10 → Sa Calobra",
+    "routedKm": 14.4
+  },
+  "tail-of-the-dragon": {
+    "waypoints": [
+      [35.467, -83.9203],
+      [35.5225, -83.9874]
+    ],
+    "note": "Deals Gap → Tabcat Creek bridge, on US 129",
+    "routedKm": 18.4
+  },
+  "pacific-coast-highway-big-sur": {
+    "waypoints": [
+      [36.542, -121.91],
+      [36.37159, -121.90193],
+      [35.6439, -121.1908]
+    ],
+    "note": "Carmel → San Simeon, via Bixby Creek Bridge and Big Sur",
+    "routedKm": 144.2
+  },
+  "angeles-crest-highway": {
+    "waypoints": [
+      [34.205, -118.19],
+      [34.32977, -118.00202],
+      [34.35702, -117.85059],
+      [34.36813, -117.80341],
+      [34.3608, -117.634]
+    ],
+    "note": "La Cañada Flintridge → Wrightwood, via Newcomb's Ranch, Islip Saddle and Dawson Saddle",
+    "routedKm": 96.4
+  },
+  "blue-ridge-parkway": {
+    "waypoints": [
+      [38.03121, -78.85814],
+      [37.94813, -78.92664],
+      [37.89249, -79.02454],
+      [37.8689, -79.14803],
+      [37.80866, -79.22259],
+      [37.76778, -79.2844],
+      [37.66584, -79.31927],
+      [37.57111, -79.35386],
+      [37.51538, -79.50554],
+      [37.44845, -79.60556],
+      [37.45351, -79.71281],
+      [37.41288, -79.78241],
+      [37.3447, -79.84321],
+      [37.2078, -79.96477],
+      [37.12971, -80.12111],
+      [37.06293, -80.11881],
+      [37.01306, -80.12639],
+      [36.93327, -80.18571],
+      [36.84671, -80.30059],
+      [36.74312, -80.40778],
+      [36.67225, -80.46817],
+      [36.65405, -80.55445],
+      [36.66907, -80.61167],
+      [36.65215, -80.70399],
+      [36.61756, -80.77689],
+      [36.56553, -80.90939],
+      [36.4657, -80.98444],
+      [36.44148, -81.09365],
+      [36.40802, -81.19604],
+      [36.36836, -81.29099],
+      [36.29307, -81.37086],
+      [36.24391, -81.48162],
+      [36.23035, -81.53095],
+      [36.21382, -81.60004],
+      [36.15039, -81.62459],
+      [36.1331, -81.74374],
+      [36.09336, -81.81301],
+      [36.025, -81.87279],
+      [35.98008, -81.9233],
+      [35.87835, -82.00325],
+      [35.83601, -82.11066],
+      [35.76665, -82.16718],
+      [35.75594, -82.18371],
+      [35.70997, -82.36505],
+      [35.62821, -82.49397],
+      [35.58096, -82.47624],
+      [35.51868, -82.52934],
+      [35.45177, -82.65251],
+      [35.43047, -82.73717],
+      [35.36871, -82.79202],
+      [35.32546, -82.82632],
+      [35.35315, -82.97681],
+      [35.43868, -83.05446],
+      [35.4406, -83.08009],
+      [35.50951, -83.1699],
+      [35.50846, -83.17402],
+      [35.51591, -83.20614],
+      [35.52049, -83.24695],
+      [35.51544, -83.27028],
+      [35.51308, -83.3061]
+    ],
+    "note": "Rockfish Gap → Oconaluftee, Cherokee, along the whole Parkway. Two short detours (US 501 at the James River and through Roanoke on VA 24 and US 220) skip sections closed by the Park Service",
+    "routedKm": 766.4
+  },
+  "million-dollar-highway": {
+    "waypoints": [
+      [38.0228, -107.6714],
+      [37.899, -107.712],
+      [37.812, -107.6645]
+    ],
+    "note": "Ouray → Silverton, via Red Mountain Pass",
+    "routedKm": 37.7
+  },
+  "beartooth-highway": {
+    "waypoints": [
+      [45.1859, -109.2471],
+      [44.96904, -109.47131],
+      [45.02, -109.9336]
+    ],
+    "note": "Red Lodge → Cooke City, via Beartooth Pass",
+    "routedKm": 103
+  },
+  "sea-to-sky-highway": {
+    "waypoints": [
+      [49.287, -123.12],
+      [49.3178, -123.1364],
+      [49.3744, -123.2739],
+      [49.6981, -123.1559],
+      [50.1172, -122.9543],
+      [50.3204, -122.8081],
+      [50.40516, -122.31221],
+      [50.6939, -121.9337]
+    ],
+    "note": "Vancouver → Lillooet, via Horseshoe Bay, Squamish, Whistler, Pemberton and Duffey Lake",
+    "routedKm": 260.2
+  },
+  "cabot-trail": {
+    "waypoints": [
+      [46.0997, -60.7536],
+      [46.20867, -60.59498],
+      [46.30156, -60.6208],
+      [46.39725, -60.49722],
+      [46.55027, -60.41131],
+      [46.6919, -60.3676],
+      [46.8845, -60.5063],
+      [46.8231, -60.7999],
+      [46.6259, -61.0157],
+      [46.3329, -61.0961],
+      [46.0997, -60.7536]
+    ],
+    "note": "Baddeck → Baddeck, anticlockwise via St Ann's, North River, Ingonish, Cape North, Pleasant Bay, Chéticamp and Margaree Forks",
+    "routedKm": 295.8
+  },
+  "hakone-turnpike": {
+    "waypoints": [
+      [35.2371, 139.141],
+      [35.18517, 139.05017]
+    ],
+    "note": "Odawara (Hayakawa entrance) → Daikanzan",
+    "routedKm": 15.2
+  },
+  "irohazaka": {
+    "waypoints": [
+      [36.739, 139.5271],
+      [36.73685, 139.51733],
+      [36.7389, 139.4995],
+      [36.739, 139.5271]
+    ],
+    "note": "Umagaeshi → Umagaeshi, up the second Irohazaka to Lake Chūzenji and back down the first",
+    "routedKm": 19.5
+  },
+  "mae-hong-son-loop": {
+    "waypoints": [
+      [18.7814, 98.989],
+      [19.0723, 98.9387],
+      [19.35811, 98.44058],
+      [19.5223, 98.2471],
+      [19.3015, 97.9666],
+      [18.8294, 97.9346],
+      [18.1597, 97.9301],
+      [18.1935, 98.6117],
+      [18.4221, 98.6773],
+      [18.7814, 98.989]
+    ],
+    "note": "Chiang Mai → Chiang Mai, anticlockwise via Pai, Mae Hong Son, Mae Sariang and Chom Thong",
+    "routedKm": 590.2
+  },
+  "jebel-hafeet": {
+    "waypoints": [
+      [24.11298, 55.75139],
+      [24.0589, 55.7772]
+    ],
+    "note": "Foot of the mountain at Green Mubazzarah → summit car park",
+    "routedKm": 11
+  },
+  "great-ocean-road": {
+    "waypoints": [
+      [-38.3267, 144.3134],
+      [-38.5412, 143.9748],
+      [-38.7547, 143.6692],
+      [-38.6793, 143.3914],
+      [-38.6634, 143.1057],
+      [-38.61963, 142.99537],
+      [-38.60612, 142.87702],
+      [-38.3862, 142.6002]
+    ],
+    "note": "Torquay → Allansford, via Lorne, Apollo Bay, Lavers Hill, the Twelve Apostles and Peterborough",
+    "routedKm": 245.7
+  },
+  "lyell-highway-tasmania": {
+    "waypoints": [
+      [-42.8821, 147.3257],
+      [-42.7802, 147.0615],
+      [-42.4847, 146.711],
+      [-42.34335, 146.46999],
+      [-42.252791, 146.476149],
+      [-42.15433, 146.39974],
+      [-42.1342, 146.2307],
+      [-42.0801, 145.5554]
+    ],
+    "note": "Hobart → Queenstown, via New Norfolk, Ouse, Tarraleah and Derwent Bridge",
+    "routedKm": 260.7
+  },
+  "great-alpine-road": {
+    "waypoints": [
+      [-36.3564, 146.3228],
+      [-36.7285, 146.9608],
+      [-36.8923, 147.0639],
+      [-36.9753, 147.1281],
+      [-37.1004, 147.5923],
+      [-37.8255, 147.6305]
+    ],
+    "note": "Wangaratta → Bairnsdale, via Bright, Harrietville, Mount Hotham and Omeo",
+    "routedKm": 307.9
+  },
+  "crown-range-road": {
+    "waypoints": [
+      [-45.0312, 168.6626],
+      [-44.9775, 168.8493],
+      [-44.99251, 168.93852],
+      [-44.8815, 169.0034],
+      [-44.6942, 169.1365]
+    ],
+    "note": "Queenstown → Wānaka, via Arrow Junction, the Crown Range summit and Cardrona",
+    "routedKm": 69.1
+  },
+  "chapmans-peak-drive": {
+    "waypoints": [
+      [-34.046639, 18.361757],
+      [-34.079049, 18.357101],
+      [-34.097119, 18.370271]
+    ],
+    "note": "Hout Bay → Noordhoek, on the M6 toll road",
+    "routedKm": 9.5
+  },
+  "franschhoek-pass": {
+    "waypoints": [
+      [-33.91529, 19.12348],
+      [-33.90584, 19.15655],
+      [-33.990207, 19.185819]
+    ],
+    "note": "Huguenot Monument, Franschhoek → R321 junction above Theewaterskloof Dam, over the Franschhoek Pass. About 20 km from the monument to the junction; the 15 km quoted is the pass proper",
+    "routedKm": 19.9
+  },
+  "serra-do-rio-do-rastro": {
+    "waypoints": [
+      [-28.3942, -49.3975],
+      [-28.3888, -49.5526]
+    ],
+    "note": "Lauro Müller → Serra do Rio do Rastro lookout",
+    "routedKm": 24.2
+  }
+}

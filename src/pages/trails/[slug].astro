@@ -98,7 +98,7 @@ const schema = trail
               <li>{trail.lat.toFixed(4)}, {trail.lng.toFixed(4)}<small>Coordinates of the key point on the route</small></li>
               <li><a href={`https://www.google.com/maps/search/?api=1&query=${trail.lat},${trail.lng}`} rel="noopener">Open in Google Maps</a></li>
               <li><a href={`https://www.openstreetmap.org/?mlat=${trail.lat}&mlon=${trail.lng}#map=11/${trail.lat}/${trail.lng}`} rel="noopener">Open in OpenStreetMap</a></li>
-              {route && <li><a href={`/gpx/${trail.slug}.gpx`} download>Download the GPX route</a><small>{route.note ? `${route.note}. ` : ""}{route.routedKm ? `${route.routedKm} km. ` : ""}For satnavs, phones and route planners.</small></li>}
+              {route && <li><a href={`/gpx/${trail.slug}.gpx`} download>Download the GPX route</a><small>{route.note ? `${route.note.split(". ")[0]}. ` : ""}{route.routedKm ? `${route.routedKm} km. ` : ""}For satnavs, phones and route planners.</small></li>}
             </ul>
             {trail.links.length > 0 && (
               <>
